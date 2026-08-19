@@ -38,8 +38,7 @@ I build modern web experiences, dive deep into SEO & digital strategy, leverage 
 
 ### 📊 GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=AliaRior&show_icons=true&theme=radial)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AliaRior&layout=compact&theme=radial)
+![AliaRior's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=AliaRior&show_icons=true&theme=tokyonight)
 
 ---
 *“Continuously learning, building, and sharing with the tech community.”*
